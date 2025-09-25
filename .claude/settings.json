@@ -1,0 +1,31 @@
+{
+  "model": "claude-3-5-sonnet-20241022",
+  "team": {
+    "size": 11,
+    "members": [
+      "project-orchestrator",
+      "product-owner",
+      "ux-designer",
+      "frontend-developer",
+      "backend-developer",
+      "qa-engineer",
+      "devops-engineer",
+      "marketing-landing",
+      "code-review",
+      "lead-tech",
+      "scrum-master"
+    ],
+    "collaboration": {
+      "autoHandoff": true,
+      "sharedContext": true,
+      "parallelWork": false
+    }
+  },
+  "autoApprove": ["Read", "SearchFiles", "RunTests"],
+  "requireApproval": ["Write", "Edit", "Bash"],
+  "customCommands": {
+    "build-product": ".claude/commands/build-product.md",
+    "sprint-ceremony": ".claude/commands/sprint-ceremony.md",
+    "tech-review": ".claude/commands/tech-review.md"
+  }
+}
